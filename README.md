@@ -49,7 +49,7 @@ A bespoke version of [Navigation Computer](https://github.com/BattletechModders/
 
 ### Installation
 
-Download the [latest release](https://github.com/AkiraBrahe/NavigationComputer/releases/latest) of the mod and unpack it into your `Battletech\Mods` folder after installing BattleTech Extended Tactics.
+Download the [latest release](https://github.com/Kierkes/NavigationComputer/releases/latest) of the mod and unpack it into your `Battletech\Mods` folder after installing BattleTech Extended Tactics.
 
 ### Hotkeys
 

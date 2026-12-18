@@ -5,7 +5,7 @@
 
   "Description": "Adds system search, map modes, and custom routes into the game.",
   "Author": "mpstark, kierk",
-  "Website": "https://github.com/AkiraBrahe/NavigationComputer",
+  "Website": "https://github.com/Kierkes/NavigationComputer",
 
   "DependsOn": [ "BT_Extended_Timeline", "JwTweaks" ],
   "OptionallyDependsOn": [ "ColourfulFlashPoints" ],
